@@ -1,0 +1,6 @@
+id,name,email,phone,address,city,state,country,postal_code,organization,created_at,updated_at
+1,John Doe,john@example.com,555-0101,123 Main St,New York,NY,USA,10001,Acme Corp,2024-01-15T10:00:00Z,2024-01-15T10:00:00Z
+2,Jane Smith,jane@example.com,555-0102,456 Oak Ave,Los Angeles,CA,USA,90001,Tech Solutions,2024-01-16T14:30:00Z,2024-01-16T14:30:00Z
+3,Bob Johnson,bob@example.com,555-0103,789 Pine Rd,Chicago,IL,USA,60601,Global Enterprises,2024-01-17T09:15:00Z,2024-01-17T09:15:00Z
+4,Alice Williams,alice@example.com,555-0104,321 Elm St,Houston,TX,USA,77001,StarTech,2024-01-18T11:45:00Z,2024-01-18T11:45:00Z
+5,Charlie Brown,charlie@example.com,555-0105,654 Maple Dr,Phoenix,AZ,USA,85001,Innovation Labs,2024-01-19T13:20:00Z,2024-01-19T13:20:00Z
